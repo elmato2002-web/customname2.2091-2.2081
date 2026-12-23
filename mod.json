@@ -1,15 +1,15 @@
 {
-	"geode": "4.9.0",
+	"geode": "5.11.2",
 	"gd": {
-		"win": "2.2074",
-		"android": "2.2074",
-		"mac": "2.2074",
-		"ios": "2.2074"
+		"win": "2.2081",
+		"android": "2.2081",
+		"mac": "2.2081",
+		"ios": "2.2081"
 	},
 	"id": "viper.custom-name",
 	"name": "Custom Name",
-	"version": "v1.1.2",
-	"developer": "Cosmella",
+	"version": "v1.21.4",
+	"developer": "GmdJelly",
 	"issues": {
 		"info": "GitHub",
 		"url": "https://github.com/Cosmella-v/Custom-Name/issues"
@@ -22,7 +22,7 @@
 			"name": "Enable Local Username",
 			"type": "bool",
 			"default": true,
-			"description": "Toggle custom name for you, you will still be able to see other usernames from other users"
+			"description": "Toggle custom name for you, you will still be able to see other usernames from other users. Forked by GmdJelly/El Mato"
 		},
 		"server-function": {
 			"name": "Server Enabled",
@@ -52,8 +52,8 @@
 	},
 	"dependencies": {
 		 "hiimjasmine00.user_data_api": {
-            "version": ">=v1.2.0",
-            "importance": "suggested"
+            "version": ">=v2.0.4",
+            "importance": "required"
         }
 	},
 	"tags": [
